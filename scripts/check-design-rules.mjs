@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 
 const frontendRoot = fileURLToPath(new URL("../", import.meta.url));
 const sourceRoot = join(frontendRoot, "src");
-const designTokenRoot = join(frontendRoot, "..", "design-system", "tokens");
+const designTokenRoot = join(frontendRoot, "design-system", "tokens");
 const supportedExtensions = new Set([".css", ".ts", ".tsx"]);
 const failures = [];
 
