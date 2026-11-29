@@ -1,0 +1,11 @@
+{
+  "error": {
+    "code": "SOURCE_NOT_CONFIGURED",
+    "message": "Кассовый источник не подключён для выбранной точки",
+    "request_id": "req_01L",
+    "details": {
+      "source": "sales",
+      "location_id": "north-komarova"
+    }
+  }
+}

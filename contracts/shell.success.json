@@ -1,0 +1,19 @@
+{
+  "data": {
+    "scope": {
+      "organization_id": "tea-story",
+      "organization_name": "Чайная история",
+      "location_id": "north-komarova",
+      "location_name": "Северный · Комарова",
+      "period_label": "Сегодня"
+    }
+  },
+  "meta": {
+    "request_id": "req_01J",
+    "generated_at": "2026-11-16T14:20:00Z",
+    "freshness": "live",
+    "freshness_label": "Данные обновлены 1 мин назад",
+    "partial_sources": [],
+    "next_cursor": null
+  }
+}

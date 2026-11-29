@@ -1,0 +1,134 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "meta": {
+    "name": "VEDENIX Foundations",
+    "version": "0.3.0",
+    "status": "prototype",
+    "updated": "2026-11-10"
+  },
+  "font": {
+    "family": {
+      "ui": "Medeo Sans",
+      "kpi": "Medeo Pixel"
+    },
+    "pixelAxis": {
+      "ELSH": 20
+    },
+    "weight": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600
+    },
+    "size": {
+      "meta": 10,
+      "body": 12,
+      "heading": 14,
+      "diagnostic": 20,
+      "page": 28,
+      "kpi": 36,
+      "hero": 64
+    },
+    "lineHeight": {
+      "meta": 14,
+      "body": 16,
+      "heading": 18,
+      "diagnostic": 24,
+      "page": 32,
+      "kpi": 36,
+      "hero": 58
+    }
+  },
+  "color": {
+    "brand": {
+      "ink": "#111111",
+      "white": "#FFFFFF",
+      "blue": "#316FD9",
+      "cold": "#8CB5ED",
+      "hotAtmosphere": "#E41852"
+    },
+    "dark": {
+      "canvas": "#0B0D10",
+      "surface": "#12161B",
+      "surfaceMuted": "#171C22",
+      "surfaceStrong": "#20262E",
+      "border": "#2A313B",
+      "borderSoft": "#222831",
+      "textPrimary": "#F5F7FA",
+      "textSecondary": "#A9B1BC",
+      "textTertiary": "#7F8996",
+      "textOnMedia": "#FFFFFF",
+      "focus": "#8CB5ED",
+      "dataPrimary": "#8CB5ED",
+      "success": "#8CB5ED",
+      "warning": "#E41852",
+      "danger": "#E41852"
+    },
+    "light": {
+      "canvas": "#F4F6F8",
+      "surface": "#FFFFFF",
+      "surfaceMuted": "#EDF1F5",
+      "surfaceStrong": "#E1E7EE",
+      "border": "#D2D9E2",
+      "borderSoft": "#E1E5EA",
+      "textPrimary": "#111111",
+      "textSecondary": "#505966",
+      "textTertiary": "#68727F",
+      "textOnMedia": "#FFFFFF",
+      "focus": "#255EBE",
+      "dataPrimary": "#8CB5ED",
+      "success": "#255EBE",
+      "warning": "#B81445",
+      "danger": "#B81445"
+    }
+  },
+  "space": {
+    "micro": 2,
+    "1": 4,
+    "2": 8,
+    "3": 12,
+    "4": 16,
+    "5": 20,
+    "6": 24,
+    "8": 32,
+    "10": 40,
+    "12": 48,
+    "16": 64,
+    "20": 80
+  },
+  "inset": {
+    "compact": 12,
+    "panel": 16,
+    "feature": 20
+  },
+  "radius": {
+    "control": 8,
+    "panel": 12,
+    "feature": 20,
+    "pill": 999
+  },
+  "track": {
+    "size": 6,
+    "radius": 2,
+    "background": "{color.dark.surfaceStrong}"
+  },
+  "layout": {
+    "sidebarExpanded": 196,
+    "sidebarCollapsed": 52,
+    "topbar": 48,
+    "contentPaddingDesktop": 20,
+    "contentPaddingTablet": 20,
+    "contentPaddingMobile": 16,
+    "gridGapDesktop": 10,
+    "gridGapCompact": 8,
+    "gridGapMobile": 12,
+    "touchTargetMinimum": 44,
+    "contentMaximum": 1320
+  },
+  "motion": {
+    "instant": 120,
+    "standard": 180,
+    "context": 280,
+    "dataUpdate": 400,
+    "easingStandard": "cubic-bezier(0.2, 0, 0, 1)"
+  }
+}

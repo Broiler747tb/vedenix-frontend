@@ -1,0 +1,10 @@
+{
+  "error": {
+    "code": "FORBIDDEN",
+    "message": "Нет доступа к финансовым показателям этой точки",
+    "request_id": "req_01K",
+    "details": {
+      "capability": "financials.read"
+    }
+  }
+}
